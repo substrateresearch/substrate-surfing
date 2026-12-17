@@ -32,7 +32,7 @@ Substrate Surfing is the record-keeping layer for self-directed learning. The re
 
 **Working title: "Working With Agents, Verifiably."** It's the subject I know end-to-end: using AI agents, checking their work, and keeping records that survive scrutiny — built from free material that already exists (CS50-family and Harvard data-science audit courses for foundations, platform documentation and open material for agent tooling), with my checkpoints carrying the receipts discipline as the spine. Nobody else's curriculum teaches verification as the core skill. The rest teach operation and leave checking as an afterthought.
 
-**The pilot is me, as learner #001.** Not retroactively — my Kaggle Learn run and the rest count as experience, not as stages passed. Bars don't bend backwards, not even for the founder. I ride the frozen route in public, failures recorded like anyone else's. If the route can't survive its own author as its first student, it isn't ready for strangers.
+**The pilot is me, as learner #001.** Not retroactively — my Kaggle Learn run and the rest count as experience, not as stages passed. Bars don't bend backwards, not even for the author. I ride the frozen route in public, failures recorded like anyone else's. If the route can't survive its own author as its first student, it isn't ready for strangers.
 
 ## Money — amended: instead of charging, I accept a trade
 
@@ -89,6 +89,7 @@ That's not a pricing model. That's a culture with a ledger.
 - 2026-12-16: Trade amendment added on my call — the Money section now reads "instead of charging, I accept a trade"; checker capture named as a risk with pass-rate drift as its tell; open decision 3 rewritten (trade from the start vs free pilot first).
 - 2026-12-16: Public home designated on my call — a section of substrateresearch.org plus a dedicated public repo (substrateresearch/substrate-surfing); no standalone domain. Creation deferred until the programme is approved and Route 1 is frozen.
 - 2026-12-16: Programme approved on my "go" the same evening. This note published as `concept.md` in the programme repository; Route 1 frozen as v1.0; the public homes built (site section on substrateresearch.org and this repository). Open decision 1 is answered: Substrate Surfing exists. Open decision 5 answered with it: independent of the Experiment.com campaign's timing.
+- 2026-12-17: Wording correction in the pilot section — 'the founder' changed to 'the author' at my direction; I am not a founder of any of my organisations, and the note now says so by saying less.
 
 ## Where this came from
 
