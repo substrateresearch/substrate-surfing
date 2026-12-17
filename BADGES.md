@@ -15,7 +15,7 @@ Substrate Surfing issues stage badges and route certificates as Open Badges 3.0 
 A v1 credential is **hash-anchored**, not cryptographically signed.
 
 1. When a stage is recorded as `pass` in the public registry (`registry.md`), a credential is filled in from `badges/ISSUANCE-TEMPLATE.json`: the rider, the achievement, the issue date, and an evidence link pointing at the registry entry for that pass.
-2. The credential's SHA-256 hash is computed by the method below and written into the credential itself, in the `substateSurfing` extension field, as `evidenceHash`.
+2. The credential's SHA-256 hash is computed by the method below and written into the credential itself, in the `substrateSurfing` extension field, as `evidenceHash`.
 3. **The same hash is recorded in the rider's registry entry.** The registry is append-only and its git history is public, so the hash's presence and date are part of the record.
 4. **Verification** is two steps, both public: recompute the credential's hash (by hand, or with `tools/verify_badge.py`) and confirm it matches the `evidenceHash` in the credential; then confirm that a registry entry exists recording that hash, naming that rider and achievement, with verdict `pass` and a named checker.
 5. **Revocation** is a registry act: a later entry with verdict `revoked`, naming the credential and stating the reason, withdraws it. A credential whose registry entry is followed by a `revoked` entry is not valid, whatever the file itself says.
@@ -23,7 +23,7 @@ A v1 credential is **hash-anchored**, not cryptographically signed.
 ### The hash method (exact)
 
 1. Parse the credential JSON.
-2. Remove the `evidenceHash` field from the top-level `substateSurfing` object. Leave everything else untouched, including the `substateSurfing` object itself (which may become empty).
+2. Remove the `evidenceHash` field from the top-level `substrateSurfing` object. Leave everything else untouched, including the `substrateSurfing` object itself (which may become empty).
 3. Serialise the result as canonical JSON: object keys sorted lexicographically at every depth, no insignificant whitespace (separators `,` and `:`), non-ASCII characters unescaped, encoded as UTF-8, with no trailing newline.
 4. The `evidenceHash` is the SHA-256 of those bytes, written as a lowercase hex digest.
 
@@ -38,3 +38,4 @@ It does **not** prove, by itself, who issued it in a cryptographic sense. **Cryp
 ## Record of changes
 
 - 2026-12-17: Badge machinery v1 published — issuer profile, Route 1 stage and certificate Achievements, issuance template, this integrity model, and `tools/verify_badge.py`.
+- 2026-12-17: Amendment 2026-12-17: the extension field was renamed from `substateSurfing` to `substrateSurfing` before any credential was issued; the misspelling appeared in the template, this document, and the verification script only, and no issued credential carries it.

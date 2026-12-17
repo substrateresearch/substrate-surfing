@@ -4,9 +4,9 @@
 Implements exactly the hash method defined in BADGES.md:
 
   1. Parse the credential JSON.
-  2. Remove the `evidenceHash` field from the top-level `substateSurfing`
+  2. Remove the `evidenceHash` field from the top-level `substrateSurfing`
      object. Leave everything else untouched, including the (possibly
-     now empty) `substateSurfing` object itself.
+     now empty) `substrateSurfing` object itself.
   3. Serialise as canonical JSON: object keys sorted lexicographically at
      every depth, no insignificant whitespace (separators "," and ":"),
      non-ASCII characters unescaped, encoded as UTF-8, no trailing newline.
@@ -27,7 +27,7 @@ import sys
 
 def canonical_bytes(credential):
     data = json.loads(json.dumps(credential))  # deep copy
-    extension = data.get("substateSurfing")
+    extension = data.get("substrateSurfing")
     stored_hash = None
     if isinstance(extension, dict):
         stored_hash = extension.pop("evidenceHash", None)
@@ -49,7 +49,7 @@ def main(argv):
 
     print("SHA-256 (recomputed):", digest)
     if stored_hash is None:
-        print("evidenceHash in file: (none found in the substateSurfing extension)")
+        print("evidenceHash in file: (none found in the substrateSurfing extension)")
     else:
         print("evidenceHash in file:", stored_hash)
         print("Hash match:", "YES" if stored_hash == digest else "NO")
