@@ -20,3 +20,4 @@ The ledger of record for Substrate Surfing: every route freeze, rider registrati
 |---|---|---|---|---|---|---|---|
 | 2026-12-16 | — | Route 1 frozen | route-1.md (v1.0) | — | frozen | Tony Vidlak (route author) | Route 1, "Working With Agents, Verifiably," frozen v1.0 on the author's word. Bars do not change while a rider is on the route. |
 | 2026-12-16 | Tony Vidlak (#001) | Registration | — | — | registered | Self-registration by the route author | Pilot rider. Status: not started. No stages attempted yet. Prior experience (including Kaggle Learn coursework) counts as experience only — no retroactive stage credit. |
+| 2026-12-16 | Tony Vidlak (#001) | Stage 1 — The machine underneath — STARTED | — | Route 1 v1.0, Stage 1 bar as written in route-1.md | started | — (pending) | Pilot ride begun 2026-12-16. No artifact submitted yet. Pilot rule: self-check against frozen bar, the agent assisting. |
