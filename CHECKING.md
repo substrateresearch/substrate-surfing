@@ -16,11 +16,9 @@ The pilot rider (#001) is the standing exception, stated plainly in the registry
 - Where a bar can be re-run (a notebook executes, a hash verifies, a tamper test fails), the checker re-runs it. Where a bar involves judgment, the checker records the judgment **and its reasons** in the registry entry. A verdict without reasons, where reasons were needed, is not a completed check.
 - Every check ends in a registry entry: rider, stage, artifact, bar, verdict, checker, reasons. Verdicts use the registry vocabulary (`pass` · `fail` · `not-yet` · `unconfirmed` · …).
 
-## 3. Audit sampling — PROPOSAL, awaiting ratification
+## 3. Audit sampling
 
-> **Status: proposal.** The sampling rates in this section were drafted 2026-12-17 and are **not in force** until Tony Vidlak ratifies them; ratification will be recorded here and in the registry by dated entry. Until then, the author's own checks are the audit of record.
-
-Proposed:
+> **Ratified 2026-12-17 by Tony Vidlak, as written.** The sampling rates in this section were drafted 2026-12-17 as a proposal and ratified the same day; they are programme law from that date.
 
 - The route author audits **at least 1 in 3** verdicts issued by rider-checkers, chosen at random, by re-running the check against the same frozen bar.
 - The author audits **100% of `fail` verdicts** issued by a rider-checker during that checker's first month in the role — a fail ends a rider's attempt, so a new checker's fails are all second-read until they have a month of verdicts standing.
@@ -42,7 +40,7 @@ The standing risk of the trade model is **checker capture**: riders staffing che
 
 - Bars are frozen; a soft verdict still has to cite the bar.
 - Every verdict, with its reasons, is a public registry entry under the checker's name.
-- Audit sampling (section 3, once ratified) re-runs rider-issued verdicts.
+- Audit sampling (section 3) re-runs rider-issued verdicts.
 - **Pass-rate drift is monitored in the registry.** If a checker's pass rate, or the programme's, drifts upward over time without the bars changing, that drift is itself a finding, and it will be entered in the registry as one.
 - **A checker whose audited verdicts are overturned twice loses the checker role**, removed by registry entry, with the two overturns cited. Losing the role does not revoke the checker's own stage passes; it ends their authority to issue verdicts.
 
@@ -53,3 +51,4 @@ Every verdict, every audit, every overturn, every conflict handover, and every g
 ## Record of changes
 
 - 2026-12-17: Checking protocol published. Audit sampling rates in section 3 are a proposal awaiting ratification by Tony Vidlak.
+- 2026-12-17: Audit-sampling proposal in section 3 ratified by Tony Vidlak, as written — the rates are now programme law.
