@@ -62,3 +62,4 @@ Pilot rider: Tony Vidlak, learner #001 — the route's author rides it first, in
 - 2026-12-17: Badge extension field spelling fixed in `badges/ISSUANCE-TEMPLATE.json`, `BADGES.md`, and `tools/verify_badge.py`, before any credential was issued (see the amendment note in `BADGES.md`).
 - 2026-12-17: SUBMIT.md added — stage submission, reporting, and verdict-dispute procedures.
 - 2026-12-17: CHECKING.md audit-sampling rates ratified by Tony Vidlak as written — the proposal is now programme law.
+- 2026-12-17: Rider #001 Stage 1 artifacts published under artifacts/rider-001/stage-1/ (notebook, executed notebook, vendored dataset, explainer).
