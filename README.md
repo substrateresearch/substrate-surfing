@@ -1,0 +1,51 @@
+# Substrate Surfing
+
+A programme of [Substrate Research](https://substrateresearch.org/projects/substrate-surfing/).
+
+## What it is
+
+Substrate Surfing is a curriculum that lives outside any single institution. Substrate Research publishes a **route** — a staged sequence of free and open learning resources that already exist (university audit courses, open courseware, public material) — and, between the stages, its own checkpoints: frozen bars, evidence submissions, and verification.
+
+A learner who completes a stage has that progress checked and recorded in a public registry (see `registry.md`). Finishing a route earns a Substrate Surfing certificate. It does not attest that someone attended anyone's course. It attests that they moved through an environment on their own, produced the evidence the route required, and that the evidence was checked against bars published before they started.
+
+## Why it exists
+
+Formal education sells the record separately from the teaching. Harvard's audit track is the clean example: the lectures are free, the certificate costs $149–$299, and the free learner finishes with real effort and no checkable evidence of it. Meanwhile the open material itself — CS50, Harvard Chan's public-health courses, Kaggle Learn, and hundreds like them — is better than it has ever been. What the open ocean lacks is not content. It lacks testimony: anyone can claim the swim; nobody keeps the record of it.
+
+Substrate Surfing is the record-keeping layer for self-directed learning. The resources teach. Substrate checks.
+
+## How a route works
+
+1. **The route is published in full, in advance.** Stages, source material (all free or open), the artifact each stage requires, and the bar each artifact is judged against. No stage's bar changes while anyone is riding it.
+2. **The learner rides at their own pace**, works through the open material, and produces the stage artifact — a build, a write-up, a worked analysis, a recorded demonstration. The route sets the artifact type.
+3. **Evidence is submitted and checked** against the frozen bar. Where a stranger can re-run the check, they can. Where judgment is involved, the judgment and its reasons are recorded, not hidden.
+4. **The registry entry is written either way.** Pass, not-yet, or fail — the ledger shows the attempt and the outcome, at the same size. A pass earns a stage badge; finishing every stage earns the route certificate (issued as an Open Badge 3.0 / W3C Verifiable Credential).
+5. **Revocation is real.** A certificate obtained on evidence later shown false is revoked in the same registry, with the reason stated.
+
+## The trade
+
+Verification is not sold. Instead of charging, Substrate Surfing accepts a **trade**: work that makes the route better for the next rider. A learner who passes a stage can help staff that stage's checkpoint for the people behind them, checking artifacts against the same frozen bar; verdicts they issue go in the same public registry, audited by sample. Other trades sit on a published menu (worked examples, route-testing, skills the institute needs), written down before the work starts. The guardrail does not move, it just changes currency: **a trade buys a check, never a pass.**
+
+## Route 1
+
+**Working With Agents, Verifiably** — six stages: the machine underneath; driving an agent; the record; trying to break it; when the record disagrees; and a published capstone. Full text with frozen bars: `route-1.md` (FROZEN v1.0, 2026-12-16).
+
+Pilot rider: Tony Vidlak, learner #001 — the route's author rides it first, in public, failures recorded like anyone else's. Status at freeze: **not started**.
+
+## The registry
+
+`registry.md` in this repository is the public ledger: riders, stages, artifacts, bars, verdicts, checkers, dates. It is **append-only** — entries are never edited or deleted; corrections are made by a new entry that references the old one. The git history of this repository is part of the record.
+
+## Standing line
+
+*The record can be used; its honesty is never what's sold.*
+
+## Files
+
+- `concept.md` — the founding concept note, in the author's first person.
+- `route-1.md` — Route 1, frozen v1.0, with its bars.
+- `registry.md` — the public registry ledger.
+
+## Record of changes
+
+- 2026-12-16: Repository created. Substrate Surfing approved by Tony Vidlak the same day; concept note published as `concept.md`; Route 1 frozen as v1.0; registry opened with the freeze and the pilot rider's registration as its first entries.
