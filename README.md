@@ -48,8 +48,13 @@ Pilot rider: Tony Vidlak, learner #001 — the route's author rides it first, in
 - `route-1.md` — Route 1, frozen v1.0, with its bars.
 - `registry.md` — the public registry ledger.
 - `REGISTER.md` — how to register as a rider.
+- `CHECKING.md` — the checking protocol: who may check, what a check is, audit sampling, conflicts, and checker capture.
+- `BADGES.md` — the badge system and the v1 hash-anchored integrity model, stated plainly.
+- `badges/` — the Open Badges 3.0 issuer profile, the Route 1 stage and certificate Achievements, and the issuance template.
+- `tools/verify_badge.py` — an offline script that recomputes a credential's evidence hash.
 
 ## Record of changes
 
 - 2026-12-16: Repository created. Substrate Surfing approved by Tony Vidlak the same day; concept note published as `concept.md`; Route 1 frozen as v1.0; registry opened with the freeze and the pilot rider's registration as its first entries.
 - 2026-12-16: Registration opened — REGISTER.md added; rider registration is a line in the public registry.
+- 2026-12-17: Programme machinery added — the registry's verdict vocabulary amended to v1.1 (adding `started` and `submitted`; see the amendment block in `registry.md`); badge machinery v1 published (`badges/` issuer profile, Route 1 Achievements, and issuance template, with the hash-anchored integrity model in `BADGES.md` and the offline verifier `tools/verify_badge.py`); and the checking protocol published as `CHECKING.md` (its audit-sampling rates are a proposal awaiting ratification).
