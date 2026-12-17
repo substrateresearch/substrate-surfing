@@ -2,6 +2,8 @@
 
 *Written 2026-12-16, in my voice, for my decision. Nothing here is approved, built, published, or announced until I say so.*
 
+*Status, 2026-12-17: approved on my "go" on 2026-12-16 and published in this repository the same day — see the Record of changes at the end of this note. The DRAFT framing above is the note's original wording, kept as written; this line supersedes it.*
+
 ## The idea in one paragraph
 
 Substrate Surfing is my curriculum, and it lives outside any single institution. I publish a route — a staged sequence of free and open learning resources that already exist (university audit courses, open courseware, public material) — and between the stages I put my own checkpoints: frozen bars, evidence submissions, and verification. A learner who completes a stage has that progress checked and recorded in a public registry. Finishing the route earns a Substrate Surfing certificate. It doesn't attest that someone attended anyone's course. It attests that they moved through an environment on their own and that I checked the ride.
