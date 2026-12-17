@@ -7,6 +7,9 @@ The ledger of record for Substrate Surfing: every route freeze, rider registrati
 - **Append-only.** Entries are never edited, rewritten, or deleted. A correction is made by appending a new entry that references the entry it corrects. The git history of this file is part of the record.
 - **Every outcome is entered at the same size.** Passes, failures, not-yet verdicts, withdrawals, and revocations all appear here. A registry that only shows passes is marketing, not a ledger.
 - **Verdict vocabulary:** `pass` · `fail` · `not-yet` (evidence submitted, bar not yet met) · `unconfirmed` (a prior result that a later check could not reproduce) · `revoked` (a certificate withdrawn, reason stated) · `registered` · `frozen`.
+
+> **Amendment 2026-12-17 — verdict vocabulary v1.1.** Two terms are added to the vocabulary above. `started` = a stage has been begun by the rider; no artifact submitted yet. This amendment defines the term already used in the 2026-12-16 Stage 1 entry in this ledger; that entry is unchanged. `submitted` = an artifact has been submitted and its check is not yet complete. The full verdict vocabulary, as amended, is: `registered` · `frozen` · `started` · `submitted` · `pass` · `fail` · `not-yet` · `unconfirmed` · `revoked`.
+
 - **Checker named on every verdict.** For the pilot rider (#001) there is no previous generation of riders; pilot checks are self-checks against the frozen bars, with the agent assisting, and entries say so plainly. The first external rider is the first fully independent check.
 
 ## Entry format
