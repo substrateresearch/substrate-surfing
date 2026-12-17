@@ -36,6 +36,8 @@ Pilot rider: Tony Vidlak, learner #001 — the route's author rides it first, in
 
 `registry.md` in this repository is the public ledger: riders, stages, artifacts, bars, verdicts, checkers, dates. It is **append-only** — entries are never edited or deleted; corrections are made by a new entry that references the old one. The git history of this repository is part of the record.
 
+**Registration is open.** To register as a rider, follow `REGISTER.md`: registration is a GitHub Issue on this repository, and acceptance is a line in the registry — rider number, name, route, and the trade you proposed, recorded before your first stage is checked.
+
 ## Standing line
 
 *The record can be used; its honesty is never what's sold.*
@@ -45,7 +47,9 @@ Pilot rider: Tony Vidlak, learner #001 — the route's author rides it first, in
 - `concept.md` — the founding concept note, in the author's first person.
 - `route-1.md` — Route 1, frozen v1.0, with its bars.
 - `registry.md` — the public registry ledger.
+- `REGISTER.md` — how to register as a rider.
 
 ## Record of changes
 
 - 2026-12-16: Repository created. Substrate Surfing approved by Tony Vidlak the same day; concept note published as `concept.md`; Route 1 frozen as v1.0; registry opened with the freeze and the pilot rider's registration as its first entries.
+- 2026-12-16: Registration opened — REGISTER.md added; rider registration is a line in the public registry.
