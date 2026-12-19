@@ -1,10 +1,10 @@
 # Substrate Surfing — Badges and the v1 integrity model
 
-Substrate Surfing issues stage badges and route certificates as Open Badges 3.0 / W3C Verifiable Credentials. This document states, plainly, what a v1 badge does and does not prove. Nobody should claim more for these credentials than this page supports.
+Substrate Surfing issues stage badges and route certificates as unsigned, registry-anchored credentials using Open Badges 3.0 fields. They are not Open Badges 3.0 / W3C Verifiable Credentials in the specification sense: a v1 credential carries no data-integrity proof (no cryptographic signature), which the Open Badges 3.0 specification requires of a verifiable credential. This document states, plainly, what a v1 badge does and does not prove. Nobody should claim more for these credentials than this page supports.
 
 ## Files
 
-- `badges/issuer.json` — the Open Badges 3.0 issuer profile for Substrate Research — Substrate Surfing.
+- `badges/issuer.json` — the issuer profile for Substrate Research — Substrate Surfing, in Open Badges 3.0 format.
 - `badges/route-1-stage-1.json` … `badges/route-1-stage-6.json` — one Achievement (badge class) per Route 1 stage, each carrying a one-line summary of that stage's frozen bar and a criteria link to `route-1.md`.
 - `badges/route-1-certificate.json` — the Route 1 completion Achievement: all six stages passed in the public registry.
 - `badges/ISSUANCE-TEMPLATE.json` — the fill-in credential template used for each individual issuance.
@@ -39,3 +39,4 @@ It does **not** prove, by itself, who issued it in a cryptographic sense. **Cryp
 
 - 2026-12-17: Badge machinery v1 published — issuer profile, Route 1 stage and certificate Achievements, issuance template, this integrity model, and `tools/verify_badge.py`.
 - 2026-12-17: Amendment 2026-12-17: the extension field was renamed from `substateSurfing` to `substrateSurfing` before any credential was issued; the misspelling appeared in the template, this document, and the verification script only, and no issued credential carries it.
+- 2026-12-18: Opening wording tightened: v1 credentials are described as unsigned, registry-anchored credentials using Open Badges 3.0 fields, not as Open Badges 3.0 / W3C Verifiable Credentials — v1 carries no data-integrity proof, which the specification requires. The integrity model itself is unchanged.

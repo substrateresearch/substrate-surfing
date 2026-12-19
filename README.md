@@ -19,7 +19,7 @@ Substrate Surfing is the record-keeping layer for self-directed learning. The re
 1. **The route is published in full, in advance.** Stages, source material (all free or open), the artifact each stage requires, and the bar each artifact is judged against. No stage's bar changes while anyone is riding it.
 2. **The learner rides at their own pace**, works through the open material, and produces the stage artifact — a build, a write-up, a worked analysis, a recorded demonstration. The route sets the artifact type.
 3. **Evidence is submitted and checked** against the frozen bar. Where a stranger can re-run the check, they can. Where judgment is involved, the judgment and its reasons are recorded, not hidden.
-4. **The registry entry is written either way.** Pass, not-yet, or fail — the ledger shows the attempt and the outcome, at the same size. A pass earns a stage badge; finishing every stage earns the route certificate (issued as an Open Badge 3.0 / W3C Verifiable Credential).
+4. **The registry entry is written either way.** Pass, not-yet, or fail — the ledger shows the attempt and the outcome, at the same size. A pass earns a stage badge; finishing every stage earns the route certificate (issued as an unsigned, registry-anchored Substrate Surfing badge using Open Badges 3.0 fields — v1 carries no cryptographic proof; see `BADGES.md` for what it does and does not prove).
 5. **Revocation is real.** A certificate obtained on evidence later shown false is revoked in the same registry, with the reason stated.
 
 ## The trade
@@ -51,7 +51,7 @@ Pilot rider: Tony Vidlak, learner #001 — the route's author rides it first, in
 - `SUBMIT.md` — how to submit a stage artifact, report to the programme, and dispute a verdict.
 - `CHECKING.md` — the checking protocol: who may check, what a check is, audit sampling, conflicts, and checker capture.
 - `BADGES.md` — the badge system and the v1 hash-anchored integrity model, stated plainly.
-- `badges/` — the Open Badges 3.0 issuer profile, the Route 1 stage and certificate Achievements, and the issuance template.
+- `badges/` — the issuer profile and the Route 1 stage and certificate Achievements, in Open Badges 3.0 format, and the issuance template.
 - `tools/verify_badge.py` — an offline script that recomputes a credential's evidence hash.
 
 ## Record of changes
@@ -63,3 +63,4 @@ Pilot rider: Tony Vidlak, learner #001 — the route's author rides it first, in
 - 2026-12-17: SUBMIT.md added — stage submission, reporting, and verdict-dispute procedures.
 - 2026-12-17: CHECKING.md audit-sampling rates ratified by Tony Vidlak as written — the proposal is now programme law.
 - 2026-12-17: Rider #001 Stage 1 artifacts published under artifacts/rider-001/stage-1/ (notebook, executed notebook, vendored dataset, explainer).
+- 2026-12-18: Badge wording tightened to match the v1 policy in `BADGES.md`: the route certificate is described as an unsigned, registry-anchored Substrate Surfing badge using Open Badges 3.0 fields. V1 credentials carry no data-integrity proof and are not Open Badges 3.0 / W3C Verifiable Credentials in the specification sense; the earlier wording claimed the label without the proof. Wording only — no bar, policy, or registry entry changed.
