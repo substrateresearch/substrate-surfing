@@ -85,7 +85,7 @@
 
 **Bar:** The full package is public and a checker can re-run the verification from the published record alone. The account claims exactly what the evidence supports, in the past tense where the past tense is what's true, and the failures are in it at the same size as the passes.
 
-**Route certificate** issues on completion of all six stages, as an Open Badge with the registry entry behind it.
+**Route certificate** issues on completion of all six stages, as an unsigned, registry-anchored badge using Open Badges 3.0 fields, with the registry entry behind it (the v1 integrity model is stated in `BADGES.md`).
 
 ---
 
@@ -98,3 +98,4 @@
 ## Record of changes
 
 - 2026-12-16: Route 1 frozen as v1.0 by Tony Vidlak. Pilot rider Tony Vidlak (learner #001) registered the same day, status not started. The route text is adapted from the route draft of the same date without changing any bar.
+- 2026-12-18: Erratum, wording only: the Route certificate line now describes the certificate as an unsigned, registry-anchored badge using Open Badges 3.0 fields, matching the v1 policy in `BADGES.md`. No bar, stage, or requirement changed; no rider is judged any differently under this correction.

@@ -17,7 +17,7 @@ Substrate Surfing is the record-keeping layer for self-directed learning. The re
 ## Why it's defensible
 
 - **I borrow no prestige.** The curriculum is mine, the bars are mine, and the certificate certifies a verified run of my route and nothing else. No institution is named as a sponsor or endorser — source material is cited the way a syllabus cites readings.
-- **Legitimacy comes from method, not accreditation.** I publish the bars and freeze them before a stage opens. Evidence is linked from a public registry. Non-completions and revocations are recorded in the same ledger as passes, at the same size. Certificates go out as Open Badges 3.0 / W3C Verifiable Credentials, so any stranger can machine-check an issuance without taking my website's word for it.
+- **Legitimacy comes from method, not accreditation.** I publish the bars and freeze them before a stage opens. Evidence is linked from a public registry. Non-completions and revocations are recorded in the same ledger as passes, at the same size. Certificates go out as unsigned, registry-anchored badges using Open Badges 3.0 fields, so any stranger can machine-check an issuance against the public registry — recompute the credential's hash and find the registry entry recording it — without taking my website's word for it. V1 carries no cryptographic signature, so these are not yet Verifiable Credentials in the specification sense; signing is a named future step, and `BADGES.md` states exactly what v1 does and does not prove.
 - **It's my house discipline applied to people.** ACCL asks of an agent: what was it instructed to do, what did it do, can a stranger check? Surfing asks the same of a learner. It's an application of the verification work — kin to the Verification Reports strand I've proposed — **not a fifth research layer** alongside EBA, 3N1, ACCL, and Emerson.
 
 ## How a route works
@@ -90,6 +90,7 @@ That's not a pricing model. That's a culture with a ledger.
 - 2026-12-16: Public home designated on my call — a section of substrateresearch.org plus a dedicated public repo (substrateresearch/substrate-surfing); no standalone domain. Creation deferred until the programme is approved and Route 1 is frozen.
 - 2026-12-16: Programme approved on my "go" the same evening. This note published as `concept.md` in the programme repository; Route 1 frozen as v1.0; the public homes built (site section on substrateresearch.org and this repository). Open decision 1 is answered: Substrate Surfing exists. Open decision 5 answered with it: independent of the Experiment.com campaign's timing.
 - 2026-12-17: Wording correction in the pilot section — 'the founder' changed to 'the author' at my direction; I am not a founder of any of my organisations, and the note now says so by saying less.
+- 2026-12-18: Badge wording corrected to the v1 policy: certificates are unsigned, registry-anchored badges using Open Badges 3.0 fields, not Open Badges 3.0 / W3C Verifiable Credentials — v1 has no data-integrity proof. The machine-check claim stands, scoped to the registry and the hash, as `BADGES.md` states it.
 
 ## Where this came from
 
