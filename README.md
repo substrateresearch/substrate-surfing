@@ -64,3 +64,7 @@ Pilot rider: Tony Vidlak, learner #001 — the route's author rides it first, in
 - 2026-12-17: CHECKING.md audit-sampling rates ratified by Tony Vidlak as written — the proposal is now programme law.
 - 2026-12-17: Rider #001 Stage 1 artifacts published under artifacts/rider-001/stage-1/ (notebook, executed notebook, vendored dataset, explainer).
 - 2026-12-18: Badge wording tightened to match the v1 policy in `BADGES.md`: the route certificate is described as an unsigned, registry-anchored Substrate Surfing badge using Open Badges 3.0 fields. V1 credentials carry no data-integrity proof and are not Open Badges 3.0 / W3C Verifiable Credentials in the specification sense; the earlier wording claimed the label without the proof. Wording only — no bar, policy, or registry entry changed.
+
+## Closure — 2026-12-24
+
+The Substrate Surfing experiment was ended by Tony Vidlak's decision on 24 December 2026. The record stands as it was left: Route 1 remains frozen as v1.0, and the registry stands as written — Stage 1 begun by rider #001, no verdict issued, and no verdict will issue. This repository is archived; its history is part of the record and is preserved as it stands.
